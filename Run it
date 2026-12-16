@@ -1,0 +1,6 @@
+docker compose up -d
+psql postgres://postgres:dev@localhost:5432/mytube -f schema.sql
+# open http://localhost:9001 → create bucket "videos"
+cd api && npm install && npm run dev      # terminal 1
+cd api && npm run worker                  # terminal 2
+cd web && npm install && npm run dev      # terminal 3
