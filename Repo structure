@@ -1,0 +1,23 @@
+my-tube/
+├── .gitignore
+├── README.md
+├── docker-compose.yml
+├── schema.sql
+├── package.json
+├── api/
+│   ├── package.json
+│   ├── tsconfig.json
+│   └── src/
+│       ├── db.ts
+│       ├── auth.ts
+│       ├── server.ts
+│       └── worker.ts
+└── web/
+    ├── package.json
+    ├── next.config.js
+    └── app/
+        ├── layout.tsx
+        ├── page.tsx
+        ├── login/page.tsx
+        ├── upload/page.tsx
+        └── watch/[id]/page.tsx
