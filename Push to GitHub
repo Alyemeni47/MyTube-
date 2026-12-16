@@ -1,0 +1,4 @@
+git init
+git add .
+git commit -m "Initial My Tube skeleton"
+gh repo create my-tube --public --source=. --push
